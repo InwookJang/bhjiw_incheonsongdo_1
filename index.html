@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 검색엔진 노출 방지 (주소를 아는 사람만 접근하도록 보조) -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>인천뉴스 - [단독] "진짜 산타가 나타났다!" 인천 송도5동 상공서 '루돌프 썰매' 포착</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Noto Sans KR & Serif for authentic Korean news feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&family=Nanum+Brush+Script&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans KR', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      -webkit-font-smoothing: antialiased;
+    }
+    .logo-brush {
+      font-family: 'Nanum Brush Script', cursive;
+      color: #0b5d7a;
+      letter-spacing: -1px;
+    }
+    .clickable-main-article {
+      transition: background-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .clickable-main-article:hover {
+      background-color: #f8fafc;
+    }
+    .clickable-main-article:hover .main-headline {
+      color: #0b5d7a;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  </style>
+</head>
+<body class="bg-white text-[#111]">
+
+  <!-- Top Utility & Logo Header -->
+  <header class="w-full max-w-[1200px] mx-auto px-4 pt-3 pb-2">
+    <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-3 pb-3">
+      <div class="text-[12px] text-[#444] font-medium text-left hidden md:block">
+        2026-12-25 01:25 (금)
+      </div>
+
+      <div class="text-center">
+        <a href="#" onclick="showHome(event)" class="inline-block select-none">
+          <span class="logo-brush text-[54px] sm:text-[64px] leading-none font-bold">인천뉴스</span>
+        </a>
+        <div class="text-[11px] text-[#555] md:hidden mt-1">2026-12-25 01:25 (금)</div>
+      </div>
+
+      <div class="hidden md:flex flex-col items-end gap-1.5">
+        <div class="text-[12px] text-[#222] underline cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">기사제보</div>
+        <div class="flex items-center gap-1">
+          <div class="flex items-center border border-[#333] rounded-sm overflow-hidden h-[30px] bg-white">
+            <input type="text" placeholder="검색어를 입력해주세요" class="text-[12px] px-2.5 w-[150px] outline-none text-[#222]">
+            <button type="button" onclick="noop(event)" class="px-2 text-[#222] hover:bg-gray-100 h-full flex items-center" aria-label="검색">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+            </button>
+          </div>
+          <button type="button" onclick="noop(event)" class="w-[30px] h-[30px] bg-[#111] text-white text-sm font-bold flex items-center justify-center rounded-sm hover:bg-[#333]">+</button>
+        </div>
+        <div class="flex items-center gap-2 text-[11px] text-[#555]">
+          <span class="cursor-pointer hover:text-[#111]" onclick="noop(event)">Language ▾</span>
+          <span class="text-gray-300">|</span>
+          <span class="cursor-pointer hover:text-[#111]" onclick="noop(event)">로그인</span>
+          <span class="cursor-pointer hover:text-[#111]" onclick="noop(event)">회원가입</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="border-t border-b-2 border-t-[#e5e7eb] border-b-[#111] overflow-x-auto">
+      <ul class="flex items-center justify-start md:justify-between gap-4 sm:gap-5 px-1 py-2.5 text-[14px] font-bold text-[#111] whitespace-nowrap">
+        <li class="cursor-pointer hover:text-[#0b5d7a] flex items-center" onclick="noop(event)">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="showHome(event)">전체기사</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">오피니언</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">정치</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">경제</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">사회</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">히스토리</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">韓인천·中산둥성</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">인천뉴스 알림</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">인천을 빛낸 인물 대상</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">인천뉴스TV</li>
+        <li class="cursor-pointer hover:text-[#0b5d7a]" onclick="noop(event)">CMS 후원</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== VIEW 1: MAIN HOME VIEW ==================== -->
+  <main id="home-view" class="w-full max-w-[1200px] mx-auto px-4 py-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+
+      <!-- Left Column -->
+      <aside class="lg:col-span-3 lg:border-r lg:border-[#e5e7eb] lg:pr-6 order-2 lg:order-1">
+        <article class="cursor-default pb-6 border-b border-[#e5e7eb]">
+          <h3 class="text-[15px] font-bold leading-[1.45] text-[#111] mb-3">
+            [속보] 제물포구의회 29일 임시회 개최 ... 통합재정안정화기금 250억원 다시 쟁점
+          </h3>
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="bg-slate-200 rounded-sm overflow-hidden aspect-[4/3] relative flex items-center justify-center">
+              <svg viewBox="0 0 120 90" class="w-full h-full">
+                <rect width="120" height="90" fill="#cbd5e1"/>
+                <rect x="0" y="0" width="120" height="28" fill="#93c5fd"/>
+                <rect x="18" y="22" width="84" height="68" fill="#e2e8f0" stroke="#94a3b8"/>
+                <rect x="28" y="34" width="18" height="12" fill="#475569"/>
+                <rect x="51" y="34" width="18" height="12" fill="#475569"/>
+                <rect x="74" y="34" width="18" height="12" fill="#475569"/>
+                <rect x="28" y="54" width="18" height="12" fill="#475569"/>
+                <rect x="51" y="54" width="18" height="12" fill="#475569"/>
+                <rect x="74" y="54" width="18" height="12" fill="#475569"/>
+                <text x="60" y="83" font-size="8" text-anchor="middle" fill="#1e3a8a" font-weight="bold">제물포구청</text>
+              </svg>
+            </div>
+            <div class="bg-slate-200 rounded-sm overflow-hidden aspect-[4/3] relative flex items-center justify-center">
+              <svg viewBox="0 0 120 90" class="w-full h-full">
+                <rect width="120" height="90" fill="#d6d3d1"/>
+                <rect x="0" y="0" width="120" height="24" fill="#bae6fd"/>
+                <rect x="14" y="18" width="92" height="72" fill="#f5f5f4" stroke="#a8a29e"/>
+                <rect x="26" y="32" width="68" height="16" fill="#334155"/>
+                <rect x="26" y="56" width="28" height="34" fill="#64748b"/>
+                <rect x="66" y="56" width="28" height="34" fill="#64748b"/>
+                <text x="60" y="43" font-size="9" text-anchor="middle" fill="#ffffff" font-weight="bold">구의회</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- 인기기사 Section -->
+        <section class="pt-6">
+          <h2 class="text-[16px] font-bold text-[#111] mb-4 pb-2 border-b-2 border-[#111]">인기기사</h2>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3 cursor-pointer group" onclick="openArticle()">
+              <img src="대문컷.png"
+                   alt="산타 포착 썸네일"
+                   data-img-slot="img1"
+                   onerror="this.src='https://placehold.co/80x80/0f172a/ffffff?text=SANTA'"
+                   class="w-12 h-12 rounded-full object-cover shrink-0 border border-gray-200">
+              <p class="text-[13px] font-medium leading-[1.45] text-[#222] group-hover:underline">
+                [단독] "진짜 산타가 나타났다!" 인천 송도5동 상공서 '루돌프 썰매' 포착
+              </p>
+            </div>
+            <div class="flex items-start gap-3 cursor-default pt-3 border-t border-gray-100">
+              <div class="w-12 h-12 rounded-full bg-slate-800 shrink-0 flex items-center justify-center text-white text-[10px] font-bold">
+                단독
+              </div>
+              <p class="text-[13px] font-medium leading-[1.45] text-[#555]">
+                [단독] "차라리 부서 옮기겠다"... 인천 서부경찰서 A과장 갑질 의혹
+              </p>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Column -->
+      <div class="lg:col-span-9 order-1 lg:order-2">
+        <section id="main-featured-area"
+                 onclick="openArticle()"
+                 role="button"
+                 tabindex="0"
+                 onkeydown="if(event.key==='Enter'||event.key===' ') openArticle();"
+                 class="clickable-main-article cursor-pointer rounded-md p-2 sm:p-3 -mx-2 sm:-mx-3 pb-7 border-b border-[#e5e7eb]">
+          <h1 class="main-headline text-[24px] sm:text-[32px] font-black tracking-tight leading-[1.3] text-[#111] mb-4">
+            [단독] "진짜 산타가 나타났다!" 인천 송도5동 상공서 '루돌프 썰매' 포착... 제보 잇따라
+          </h1>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+            <div class="md:col-span-4 order-2 md:order-1">
+              <p class="text-[14px] font-bold text-[#222] leading-[1.5] mb-2">
+                25일 새벽 1시 25분경 e편한세상송도(랜드마크로 113) 상공서 목격...
+              </p>
+              <p class="text-[13.5px] text-[#555] leading-[1.68]">
+                인천뉴스 김민우 기자 | 크리스마스인 25일 새벽, 인천 연수구 송도5동 아파트 단지 상공에서 산타클로스와 루돌프 썰매로 추정되는 비행 물체가 목격됐다는 주민 제보가 잇따라 화제다. 이날 새벽 1시 25분경 랜드마크로 113 e편한세상송도 인근에서 하늘에 이상한 빨간 불빛이 보여 휴대폰 카메라로 급히 촬영했다는 사진이 공개되며...
+              </p>
+              <span class="inline-block mt-3 text-[12px] font-bold text-[#0b5d7a]">기사 전체보기 →</span>
+            </div>
+
+            <!-- Main Thumbnail Photo (대문컷.png) -->
+            <div class="md:col-span-8 order-1 md:order-2">
+              <div class="overflow-hidden rounded-sm border border-gray-200 bg-slate-900 aspect-[16/9]">
+                <img src="대문컷.png"
+                     alt="송도 e편한세상송도 창밖 야경 상공에 포착된 산타클로스와 루돌프 썰매"
+                     data-img-slot="img1"
+                     onerror="this.src='https://placehold.co/800x450/0f172a/e2e8f0?text=Songdo+Santa+Night+Photo'"
+                     class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 주요뉴스 Section -->
+        <section class="pt-6">
+          <h2 class="text-[17px] font-bold text-[#111] mb-4 pb-2 border-b-2 border-[#111]">주요뉴스</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="cursor-default pr-2 sm:border-r sm:border-[#e5e7eb]">
+              <h3 class="text-[16px] font-bold text-[#111] leading-[1.45]">
+                인천시, 글로벌 명문 '젠지 이스포츠' 유치 협약... 문화·콘텐츠·인재 육성 본격화
+              </h3>
+            </div>
+            <div class="cursor-default">
+              <h3 class="text-[16px] font-bold text-[#111] leading-[1.45]">
+                인천 교사 87.7%, 교사 개인 창구로 학교민원 받아... 실질적인 교사 보호 여전히 미흡
+              </h3>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== VIEW 2: ARTICLE DETAIL VIEW ==================== -->
+  <main id="article-view" class="hidden w-full max-w-[900px] mx-auto px-4 py-6">
+    <div class="mb-5">
+      <button type="button"
+              onclick="showHome(event)"
+              class="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#0b5d7a] bg-[#f0f7fa] hover:bg-[#e1f0f5] px-3.5 py-2 rounded-md border border-[#cfe5ed] transition">
+        ← 인천뉴스 메인으로 돌아가기
+      </button>
+    </div>
+
+    <article>
+      <div class="flex items-center gap-2 text-[13px] font-bold mb-2">
+        <span class="text-[#0b5d7a]">인천/송도</span>
+        <span class="text-gray-300">|</span>
+        <span class="bg-[#d92b2b] text-white px-2 py-0.5 rounded-sm text-[11px]">단독/속보</span>
+      </div>
+
+      <h1 class="text-[26px] sm:text-[34px] font-black leading-[1.3] tracking-tight text-[#111] mb-4">
+        [단독/속보] “진짜 산타가 나타났다!” 인천 송도5동 상공서 '루돌프 썰매' 포착… 제보 잇따라
+      </h1>
+
+      <div class="border-l-4 border-[#0b5d7a] pl-3.5 py-1 mb-4 space-y-1 text-[15px] font-semibold text-[#333]">
+        <p>25일 새벽 1시 25분경 e편한세상송도(랜드마크로 113) 상공서 목격</p>
+        <p>주민들 “빨간 불빛 내며 북동쪽으로 비행… 드론 아닌 썰매 형태”</p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#e5e7eb] text-[13px] text-[#666]">
+        <div>
+          <span class="font-bold text-[#222]">인천뉴스 김민우 기자</span>
+          <span class="mx-2 text-gray-300">|</span>
+          <span>입력 2026.12.25. 01:25</span>
+          <span class="mx-2 text-gray-300">|</span>
+          <span>수정 2026.12.25. 01:25</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="copyShareLink()" class="text-[12px] px-2.5 py-1 border border-gray-300 rounded hover:bg-gray-50 text-[#333]">링크복사</button>
+        </div>
+      </div>
+
+      <!-- Photo 1: 대문컷.png -->
+      <figure class="my-7">
+        <div class="overflow-hidden rounded-sm border border-gray-200 bg-slate-900">
+          <img src="대문컷.png"
+               alt="송도 e편한세상송도 창밖 야경 상공에 포착된 산타클로스와 루돌프 썰매"
+               data-img-slot="img1"
+               onerror="this.src='https://placehold.co/900x506/0f172a/e2e8f0?text=Photo+1:+대문컷'"
+               class="w-full h-auto block">
+        </div>
+        <figcaption class="mt-2.5 text-[13px] text-[#555] leading-[1.5] bg-gray-50 p-3 rounded-sm border border-gray-100">
+          ▲ 25일 새벽 1시 25분경 인천 연수구 송도5동 랜드마크로 113 e편한세상송도 아파트 세대 창밖에서 한 주민이 촬영한 미확인 비행 물체. 고층 스카이라인 상공을 가로지르는 루돌프 사슴과 썰매의 실루엣이 선명하다. [독자 제보]
+        </figcaption>
+      </figure>
+
+      <div class="text-[16.5px] leading-[1.85] text-[#222] space-y-5 mb-8">
+        <p>
+          크리스마스인 25일 새벽, 인천 연수구 송도5동 아파트 단지 상공에서 산타클로스와 루돌프 썰매로 추정되는 비행 물체가 목격됐다는 제보가 쏟아져 화제다.
+        </p>
+        <p>
+          이날 새벽 1시 25분경 송도5동 e편한세상송도 아파트(랜드마크로 113) 단지에서 자녀와 함께 창밖을 보던 주민 이모(41) 씨는 “하늘에 이상한 빨간 불빛이 빠르게 지나가 휴대폰 카메라로 급히 촬영했다”며 “처음엔 드론인 줄 알았는데, 사진을 확대해 보니 사슴 여러 마리가 썰매를 끌고 날아가는 형태였고 맨 앞에는 빨간 불빛이 반짝였다”고 전했다.
+        </p>
+        <p>
+          실제 해당 사진에는 아파트 단지 너머 송도 고층 스카이라인과 도로 위 밤하늘을 가로지르는 썰매와 사슴들의 실루엣이 뚜렷하게 포착됐다.
+        </p>
+      </div>
+
+      <!-- Photo 2: 상세컷.png -->
+      <figure class="my-7 max-w-[460px] mx-auto">
+        <div class="overflow-hidden rounded-md border border-gray-300 shadow-sm bg-white">
+          <img src="상세컷.png"
+               alt="인천뉴스 모바일 단독 속보 기사 화면 캡처"
+               data-img-slot="img2"
+               onerror="this.src='https://placehold.co/460x820/1e293b/e2e8f0?text=Photo+2:+상세컷'"
+               class="w-full h-auto block">
+        </div>
+        <figcaption class="mt-2.5 text-[13px] text-[#555] leading-[1.5] bg-gray-50 p-3 rounded-sm border border-gray-100">
+          ▲ 단지 앞 상가 거리에서 또 다른 주민이 제보한 사진 및 모바일 속보 보도 화면. 두 동 사이 밤하늘 위로 이동하는 모습이 동시에 포착됐다. [독자 제보 / 인천뉴스]
+        </figcaption>
+      </figure>
+
+      <div class="text-[16.5px] leading-[1.85] text-[#222] space-y-5 mb-8">
+        <p>
+          유사한 시간대 단지 앞 상가 거리 횡단보도 인근에서도 여러 주민이 같은 비행 물체를 목격한 뒤 지역 뉴스로 제보한 것으로 알려졌다.
+        </p>
+        <p>
+          이와 관련해 항공당국 관계자는 “해당 시간대 송도 상공에 승인된 비행체나 대규모 드론 비행은 전혀 없었다”고 밝혀 신비감을 더하고 있다.
+        </p>
+      </div>
+
+      <!-- Interactive Like & Comment Count Bar -->
+      <div class="flex items-center justify-between py-4 border-t border-b border-[#e5e7eb] mb-6">
+        <div class="flex items-center gap-3">
+          <button type="button"
+                  id="like-btn"
+                  onclick="toggleLike()"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-gray-300 text-[13px] font-bold text-[#333] hover:bg-gray-50 transition">
+            <span id="like-heart">🤍</span>
+            <span>좋아요</span>
+            <span id="like-count" class="text-[#d92b2b]">128</span>
+          </button>
+          <div class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-gray-200 bg-gray-50 text-[13px] font-bold text-[#333]">
+            💬 댓글 <span class="text-[#0b5d7a]">42</span>
+          </div>
+        </div>
+        <button type="button" onclick="showHome(event)" class="text-[13px] font-semibold text-[#666] hover:text-[#111]">
+          목록으로
+        </button>
+      </div>
+
+      <!-- Realistic Comments Section -->
+      <section class="mb-10">
+        <h3 class="text-[16px] font-bold text-[#111] mb-4">독자 댓글 <span class="text-[#0b5d7a]">42</span></h3>
+        <div class="space-y-4">
+          <div class="p-4 bg-gray-50 rounded-md border border-gray-100">
+            <div class="flex items-center justify-between text-[12px] text-[#666] mb-1">
+              <span class="font-bold text-[#222]">송도맘88</span>
+              <span>방금 전</span>
+            </div>
+            <p class="text-[14px] text-[#222]">우리 애도 방금 창밖 보고 소리지르네요! 진짜 산타가 우리 동네부터 오시나 봐요ㅎㅎ</p>
+          </div>
+          <div class="p-4 bg-gray-50 rounded-md border border-gray-100">
+            <div class="flex items-center justify-between text-[12px] text-[#666] mb-1">
+              <span class="font-bold text-[#222]">랜드마크로주민</span>
+              <span>4분 전</span>
+            </div>
+            <p class="text-[14px] text-[#222]">e편한세상송도 앞인데 진짜 반짝이는 빨간 불빛 지나갔어요! 드론 소리도 전혀 안 났는데 신기하네요.</p>
+          </div>
+          <div class="p-4 bg-gray-50 rounded-md border border-gray-100">
+            <div class="flex items-center justify-between text-[12px] text-[#666] mb-1">
+              <span class="font-bold text-[#222]">인천대디</span>
+              <span>11분 전</span>
+            </div>
+            <p class="text-[14px] text-[#222]">올해 크리스마스 선물은 진짜 기대되네요. 애들한테 뉴스 보여주니까 양말 걸고 바로 자러 갔습니다ㅋㅋ</p>
+          </div>
+          <div class="p-4 bg-gray-50 rounded-md border border-gray-100">
+            <div class="flex items-center justify-between text-[12px] text-[#666] mb-1">
+              <span class="font-bold text-[#222]">송도5동파수꾼</span>
+              <span>18분 전</span>
+            </div>
+            <p class="text-[14px] text-[#222]">맨 앞 루돌프 코 빨간 불빛이 사진에도 찍혔네요. 오늘 밤 송도 하늘 최고입니다!</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-[#111] text-white text-[13px] px-4 py-2 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300 z-50">
+    링크가 복사되었습니다.
+  </div>
+
+  <footer class="w-full max-w-[1200px] mx-auto px-4 py-6 mt-8 border-t border-[#e5e7eb] text-[12px] text-[#777] text-center sm:text-left">
+    © 2026 인천뉴스(IncheonNews). All rights reserved.
+  </footer>
+
+  <script>
+    function openArticle() {
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('article-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showHome(event) {
+      if (event) event.preventDefault();
+      document.getElementById('article-view').classList.add('hidden');
+      document.getElementById('home-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function noop(event) {
+      if (event) event.preventDefault();
+    }
+
+    let liked = false;
+    function toggleLike() {
+      liked = !liked;
+      const heart = document.getElementById('like-heart');
+      const countEl = document.getElementById('like-count');
+      const current = parseInt(countEl.textContent, 10);
+      heart.textContent = liked ? '❤️' : '🤍';
+      countEl.textContent = liked ? current + 1 : current - 1;
+    }
+
+    function copyShareLink() {
+      const dummy = document.createElement('textarea');
+      dummy.value = window.location.href;
+      document.body.appendChild(dummy);
+      dummy.select();
+      try {
+        document.execCommand('copy');
+        showToast('기사 링크가 복사되었습니다.');
+      } catch (e) {
+        showToast('복사에 실패했습니다.');
+      }
+      document.body.removeChild(dummy);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0');
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
